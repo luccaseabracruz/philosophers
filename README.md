@@ -5,7 +5,7 @@
 <p align="center">
   <img src="philo/assets/dining_philosophers_deadlock.png"
        alt="Plato and Aristotle fight over one fork and shout 'ἀπορία! DEADLOCK!' at a marble table in the hall of Raphael's School of Athens"
-       width="800">
+       width="500">
 </p>
 <p align="center"><sub><i>Illustration generated with AI (Claude, Anthropic): faces and hall from
 Raphael's fresco "The School of Athens" (1509–1511, public domain), scene drawn as SVG by
