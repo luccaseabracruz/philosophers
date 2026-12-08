@@ -2,6 +2,15 @@
 
 # Philosophers
 
+<p align="center">
+  <img src="philo/assets/dining_philosophers_deadlock.png"
+       alt="Plato and Aristotle fight over one fork and shout 'ἀπορία! DEADLOCK!' at a marble table in the hall of Raphael's School of Athens"
+       width="800">
+</p>
+<p align="center"><sub><i>Illustration generated with AI (Claude, Anthropic): faces and hall from
+Raphael's fresco "The School of Athens" (1509–1511, public domain), scene drawn as SVG by
+<a href="philo/assets/generate_illustration.py">generate_illustration.py</a>.</i></sub></p>
+
 ## Description
 
 The **Philosophers** project is a classic concurrency problem that simulates the
@@ -181,3 +190,9 @@ AI was used to assist with the following aspects of this project:
   variable names
 - **README Creation**: Structuring and formatting documentation to meet
   project requirements
+- **Illustration**: The cover image (`philo/assets/dining_philosophers_deadlock.png`)
+  was generated with Claude (Anthropic). The philosophers and the hall were cut
+  out of a public-domain photo of Raphael's fresco *The School of Athens*
+  ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_School_of_Athens_by_Raffaello_Sanzio_da_Urbino_in_Vatican-Chroma_denoise_version.jpg))
+  and composed with a marble table, forks and speech bubbles drawn as SVG by
+  `philo/assets/generate_illustration.py`, which documents every step
